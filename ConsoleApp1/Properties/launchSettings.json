@@ -2,7 +2,7 @@
   "profiles": {
     "ConsoleApp1": {
       "commandName": "Project",
-      "workingDirectory": "C:\\Users\\islem\\source\\repos\\ConsoleApp1\\ConsoleApp1"
+      "workingDirectory": "$(ProjectDir)"
     }
   }
 }

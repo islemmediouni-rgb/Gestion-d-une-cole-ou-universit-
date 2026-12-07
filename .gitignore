@@ -361,3 +361,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# SQLite : fichiers temporaires (la base ecole.db, elle, est versionnée)
+*.db-shm
+*.db-wal
