@@ -4,7 +4,7 @@
 
 namespace GestionEcole.Migrations
 {
-    /// <inheritdoc />
+    /// Migration InitialCreate générée par EF Core
     public partial class InitialCreate : Migration
     {
         /// <inheritdoc />

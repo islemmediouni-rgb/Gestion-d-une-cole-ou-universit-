@@ -1,9 +1,9 @@
-﻿using GestionEcole.Data;
+﻿using GestionEcole.Data;///appele dbinitialiser puis ouvre l ecran d'acceuil
 using GestionEcole.UI;
 
 namespace GestionEcole
 {
-    internal static class Program
+    internal static class Program 
     {
         [STAThread]
         static void Main()

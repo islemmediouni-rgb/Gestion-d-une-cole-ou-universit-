@@ -5,8 +5,8 @@ namespace GestionEcole.Data
 {
     public class EcoleDbContext : DbContext
     {
-        // ===== 1. Les tables =====
-        public DbSet<Personne> Personnes { get; set; }
+        // ===== 1. Les tables ===== 
+        public DbSet<Personne> Personnes { get; set; }///declarer une table
         public DbSet<Etudiant> Etudiants { get; set; }
         public DbSet<Enseignant> Enseignants { get; set; }
         public DbSet<Administrateur> Administrateurs { get; set; }

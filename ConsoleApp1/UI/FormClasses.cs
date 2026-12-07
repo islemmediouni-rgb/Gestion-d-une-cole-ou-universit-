@@ -1,5 +1,6 @@
 ﻿using GestionEcole.Models;
 using GestionEcole.Services;
+///Les 8 écrans (chacun en .cs + .Designer.cs) et Ui (aides communes)
 
 namespace GestionEcole.UI
 {

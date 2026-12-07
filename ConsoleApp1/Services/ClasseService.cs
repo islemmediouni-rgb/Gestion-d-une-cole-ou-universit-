@@ -1,6 +1,7 @@
 ﻿using GestionEcole.Data;
 using GestionEcole.Models;
 using Microsoft.EntityFrameworkCore;
+///Un service CRUD par entité + Validation (règles communes)
 
 namespace GestionEcole.Services
 {

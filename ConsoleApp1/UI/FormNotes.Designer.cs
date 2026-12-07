@@ -1,4 +1,4 @@
-﻿namespace GestionEcole.UI
+﻿namespace GestionEcole.UI///code du concepteur
 {
     partial class FormNotes
     {
